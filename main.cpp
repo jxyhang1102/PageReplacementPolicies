@@ -309,7 +309,7 @@ int main(int argc, char* argv[]) {
 			ptrace((__ptrace_request) PTRACE_SINGLESTEP, ch_pid, nullptr, nullptr);
 		}
 		// Final output print statement
-		if (quiet && mref > 0){
+		if (mref > 0){
 			std::printf("Page Allocation: %d, RefCount: %d, Page Faults: %d (%.4f%%)\n", 
 			page_alloc, mref, page_faults, (double)page_faults / mref * 100);
                	}
