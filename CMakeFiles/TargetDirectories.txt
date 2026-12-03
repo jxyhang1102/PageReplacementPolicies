@@ -1,4 +1,0 @@
-/home/hangj/cs452progdec2/CMakeFiles/vmtrace.dir
-/home/hangj/cs452progdec2/CMakeFiles/short-loop.dir
-/home/hangj/cs452progdec2/CMakeFiles/edit_cache.dir
-/home/hangj/cs452progdec2/CMakeFiles/rebuild_cache.dir
